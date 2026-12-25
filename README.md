@@ -26,5 +26,6 @@ SAASUS_SECRET_KEY="xxxxxxxxxx"
 
 ```
 docker compose up -d
+go get github.com/saasus-platform/saasus-sdk-go@latest
 go run .
 ```
